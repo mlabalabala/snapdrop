@@ -1,0 +1,14 @@
+# .dockerignore
+
+# 忽略本地开发依赖和日志
+node_modules
+npm-debug.log
+*.log
+
+# 忽略 git 和系统文件
+.git
+.DS_Store
+
+# 忽略 Docker 相关文件本身
+Dockerfile
+.dockerignore
