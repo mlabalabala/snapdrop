@@ -3,7 +3,7 @@ Modify from [](https://github.com/RobinLinus/) and [Node-](https://github.com/Be
 Just Added Internet support and fixed the bug with Firefox receiving files.
 
 ## How to run
-Download the repository in a folder, `cd qilindrop`, install all dependencies with `npm i` and use this command: `node index.js`.
+Download the repository in a folder, `cd snapdrop`, install all dependencies with `npm i` and use this command: `node index.js`.
 
 ## Run within your ip
 Use this command, instead, to run not locally but in your public "sharable" ip: `node index.js public`.\
@@ -18,8 +18,8 @@ Enter a blank room name to return to LAN mode.
 ## 中文安装步骤：
 1、在首页的code按钮，下载压缩包解压。\
 2、安装nodejs框架，百度有详细教程，此处略过。\
-3、进入qilindrop文件夹\
-      `cd qilindrop`\
+3、进入snapdrop文件夹\
+      `cd snapdrop`\
 4、npm安装模块\
       `npm i`\
 5、运行js文件\
