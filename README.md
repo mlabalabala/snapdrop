@@ -1,4 +1,4 @@
-# qlindrop3.0
+# snapdrop
 Modify from [](https://github.com/RobinLinus/) and [Node-](https://github.com/Bellisario/node-).
 Just Added Internet support and fixed the bug with Firefox receiving files.
 
